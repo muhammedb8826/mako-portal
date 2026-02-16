@@ -1,0 +1,33 @@
+{
+  "collectionName": "components_layout_footers",
+  "info": {
+    "displayName": "Footer"
+  },
+  "options": {},
+  "attributes": {
+    "about": {
+      "type": "component",
+      "component": "components.about-footer",
+      "repeatable": false
+    },
+    "quickLinks": {
+      "type": "component",
+      "component": "components.quick-link",
+      "repeatable": false
+    },
+    "contactInformation": {
+      "type": "component",
+      "component": "components.contact-info-footer",
+      "repeatable": false
+    },
+    "followUs": {
+      "type": "component",
+      "component": "components.follow-us",
+      "repeatable": false
+    },
+    "copyRight": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

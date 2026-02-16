@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_components_about_footers",
+  "info": {
+    "displayName": "About Footer"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

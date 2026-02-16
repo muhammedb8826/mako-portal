@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_layout_top_headers",
+  "info": {
+    "displayName": "Top Header"
+  },
+  "options": {},
+  "attributes": {
+    "socialIcon": {
+      "type": "component",
+      "component": "common.social-icon",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

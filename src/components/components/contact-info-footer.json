@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_components_contact_info_footers",
+  "info": {
+    "displayName": "Contact Info Footer"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "link": {
+      "type": "component",
+      "component": "common.link-with-icon",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
